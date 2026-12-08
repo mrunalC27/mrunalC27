@@ -40,11 +40,11 @@
 <text x="302" y="137" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1" fill="#7c6c45">mag <tspan data-slot="star_one_mag" data-max="6">2.1k</tspan></text>
 <text x="436" y="244" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#efe4c4"><tspan fill="#d8b866">β </tspan><tspan data-slot="star_two_name" data-max="16">ai-engineering</tspan></text>
 <text x="436" y="259" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1" fill="#7c6c45">mag <tspan data-slot="star_two_mag" data-max="6">860</tspan></text>
-<text x="600" y="144" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#efe4c4"><tspan fill="#d8b866">γ </tspan><tspan data-slot="star_three_name" data-max="16">open source</tspan></text>
+<text x="600" y="144" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#efe4c4"><tspan fill="#d8b866">γ </tspan><tspan data-slot="star_three_name" data-max="16">OSS</tspan></text>
 <text x="600" y="159" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1" fill="#7c6c45">mag <tspan data-slot="star_three_mag" data-max="6">540</tspan></text>
 <text x="704" y="302" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#efe4c4"><tspan fill="#d8b866">δ </tspan><tspan data-slot="star_four_name" data-max="16">web</tspan></text>
 <text x="704" y="317" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1" fill="#7c6c45">mag <tspan data-slot="star_four_mag" data-max="6">210</tspan></text>
-<text x="438" y="346" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#efe4c4"><tspan fill="#d8b866">ε </tspan><tspan data-slot="star_five_name" data-max="16">backend</tspan></text>
+<text x="438" y="346" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#efe4c4"><tspan fill="#d8b866">ε </tspan><tspan data-slot="star_five_name" data-max="16">systems</tspan></text>
 <text x="438" y="361" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1" fill="#7c6c45">mag <tspan data-slot="star_five_mag" data-max="6">96</tspan></text>
 
 </svg>
