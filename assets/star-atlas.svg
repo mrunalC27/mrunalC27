@@ -36,27 +36,15 @@
 <path d="M692.4 298L700.4 298M691.7 299.7L694.8 302.8M690 300.4L690 308.4M688.3 299.7L685.2 302.8M687.6 298L679.6 298M688.3 296.3L685.2 293.2M690 295.6L690 287.6M691.7 296.3L694.8 293.2" stroke="#efe4c4" stroke-width="0.8"/><circle cx="690" cy="298" r="4" fill="#efe4c4"/><circle cx="690" cy="298" r="7" fill="none" stroke="#d8b866" stroke-width="0.6"/>
 <path d="M454.1 342L461.1 342M453.5 343.5L456.2 346.2M452 344.1L452 351.1M450.5 343.5L447.8 346.2M449.9 342L442.9 342M450.5 340.5L447.8 337.8M452 339.9L452 332.9M453.5 340.5L456.2 337.8" stroke="#efe4c4" stroke-width="0.7"/><circle cx="452" cy="342" r="3.5" fill="#efe4c4"/><circle cx="452" cy="342" r="6.5" fill="none" stroke="#d8b866" stroke-width="0.6"/>
 
-<text x="302" y="122" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#efe4c4"><tspan fill="#d8b866">α </tspan><tspan data-slot="star_one_name" data-max="16">ui-kit</tspan></text>
+<text x="302" y="122" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#efe4c4"><tspan fill="#d8b866">α </tspan><tspan data-slot="star_one_name" data-max="16">algorithms</tspan></text>
 <text x="302" y="137" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1" fill="#7c6c45">mag <tspan data-slot="star_one_mag" data-max="6">2.1k</tspan></text>
-<text x="436" y="244" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#efe4c4"><tspan fill="#d8b866">β </tspan><tspan data-slot="star_two_name" data-max="16">tidy-sql</tspan></text>
+<text x="436" y="244" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#efe4c4"><tspan fill="#d8b866">β </tspan><tspan data-slot="star_two_name" data-max="16">ai-engineering</tspan></text>
 <text x="436" y="259" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1" fill="#7c6c45">mag <tspan data-slot="star_two_mag" data-max="6">860</tspan></text>
-<text x="600" y="144" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#efe4c4"><tspan fill="#d8b866">γ </tspan><tspan data-slot="star_three_name" data-max="16">vapor</tspan></text>
+<text x="600" y="144" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#efe4c4"><tspan fill="#d8b866">γ </tspan><tspan data-slot="star_three_name" data-max="16">open source</tspan></text>
 <text x="600" y="159" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1" fill="#7c6c45">mag <tspan data-slot="star_three_mag" data-max="6">540</tspan></text>
-<text x="704" y="302" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#efe4c4"><tspan fill="#d8b866">δ </tspan><tspan data-slot="star_four_name" data-max="16">night-shift</tspan></text>
+<text x="704" y="302" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#efe4c4"><tspan fill="#d8b866">δ </tspan><tspan data-slot="star_four_name" data-max="16">web</tspan></text>
 <text x="704" y="317" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1" fill="#7c6c45">mag <tspan data-slot="star_four_mag" data-max="6">210</tspan></text>
-<text x="438" y="346" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#efe4c4"><tspan fill="#d8b866">ε </tspan><tspan data-slot="star_five_name" data-max="16">dotfiles</tspan></text>
+<text x="438" y="346" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#efe4c4"><tspan fill="#d8b866">ε </tspan><tspan data-slot="star_five_name" data-max="16">backend</tspan></text>
 <text x="438" y="361" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1" fill="#7c6c45">mag <tspan data-slot="star_five_mag" data-max="6">96</tspan></text>
 
-<!-- cartouche -->
-<path d="M858 46H1142L1158 62V358L1142 374H858L842 358V62Z" fill="#0e0d0b" fill-opacity="0.86" stroke="#d8b866" stroke-width="1.2"/>
-<path d="M865 53H1135L1151 69V351L1135 367H865L849 351V69Z" fill="none" stroke="#d8b866" stroke-width="0.5"/>
-<text x="1000" y="92" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="10" letter-spacing="4" fill="#d8b866">TABULA <tspan data-slot="plate" data-max="5" data-case="upper">XII</tspan></text>
-<path d="M940 104H1060M990 104l10-5 10 5-10 5Z" fill="#d8b866" stroke="#d8b866" stroke-width="0.6"/>
-<text x="1000" y="160" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-style="italic" fill="#efe4c4" data-slot="constellation" data-max="14">Machina</text>
-<text x="1000" y="190" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" letter-spacing="3.4" fill="#d8b866" data-slot="constellation_gloss" data-max="18" data-case="upper">THE ENGINE</text>
-<line x1="900" y1="214" x2="1100" y2="214" stroke="#d8b866" stroke-width="0.5"/>
-<text x="1000" y="246" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" font-style="italic" fill="#7c6c45">observed and charted by</text>
-<text x="1000" y="276" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" letter-spacing="1.2" fill="#efe4c4" data-slot="name" data-max="14" data-case="upper">JANE DOE</text>
-<text x="1000" y="304" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-style="italic" fill="#d8b866" data-slot="tagline" data-max="34">from a desk in Istanbul</text>
-<text x="1000" y="346" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="2" fill="#7c6c45">EPOCH <tspan data-slot="epoch" data-max="6">2026.0</tspan></text>
 </svg>
