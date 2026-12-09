@@ -11,8 +11,6 @@ I contribute to open source while exploring LLMs and AI agents. My work and lear
 
 - Technical Head at CSESA Student's Association
 - OSS Lead at Google Developer Groups
+<br>
 
-**Languages** · Python, Java, C, C++  
-**Frameworks** · FastAPI, React  
-**Database** · Postgres, SQL  
-**Tools** · Docker
+![Skills](https://skillicons.dev/icons?i=python,cpp,java,fastapi,react,postgres,firebase,docker)
