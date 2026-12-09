@@ -7,7 +7,9 @@
 **Computer Science Undergraduate** · Solapur, India  
 B.Tech CSE · N.K. Orchid College of Engineering & Technology · **Class of 2028**
 
-I contribute to open source while exploring LLMs and AI agents. My work and learning extend to algorithms and system architecture. Curious about what happens under the hood!
+I contribute to open-source projects, particularly developer tools. My work and learning span backend engineering, LLMs and AI agents, algorithms and system architecture.
+
+Usually curious about what's happening under the hood.
 
 - Technical Head at CSESA Student's Association
 - OSS Lead at Google Developer Groups
