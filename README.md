@@ -13,4 +13,4 @@ I contribute to open source while exploring LLMs and AI agents. My work and lear
 - OSS Lead at Google Developer Groups
 <br>
 
-![Skills](https://skillicons.dev/icons?i=python,cpp,java,fastapi,react,postgres,firebase,docker)
+![Skills](https://skillicons.dev/icons?i=python,cpp,java,fastapi,react,postgres,docker)
